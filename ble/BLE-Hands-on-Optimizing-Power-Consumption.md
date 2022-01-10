@@ -38,7 +38,7 @@ The biggest factor affecting current draw will be how frequently the device wake
 
 ![AdvData](files/BLE-Hands-on-Optimizing-Power-Consumption/200ms.png) 
 
-We can try reducing the TX power using [`sl_bt_system_set_tx_power`](https://docs.silabs.com/bluetooth/3.3/a00031#ga19566861d594376a52e2e1e7481bef68).
+We can try reducing the TX power using [`sl_bt_system_set_tx_power`](https://docs.silabs.com/bluetooth/3.3/a00031#ga19566861d594376a52e2e1e7481bef68),  but this does not have a large effect on the Eddystone beacon project, since TX duration is small compared to wake up and other overhead in EM0/EM1. For a device transmitting with a high duty cycle, this would be more important.
 
 
 You may be surprised by how much the current increases if the connectable type is changed from non-connectable to connectable-scannable, on my BGM220S current increased from 81 uA to 125 uA.
