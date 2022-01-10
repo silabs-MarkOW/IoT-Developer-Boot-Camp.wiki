@@ -1,0 +1,104 @@
+<?xml version="1.0" standalone="no"?>
+<!-- Creator: fig2dev Version 3.2.7a -->
+<!-- CreationDate: 2022-01-08 17:18:34 -->
+<!-- Magnification: 1.05 -->
+<svg	xmlns="http://www.w3.org/2000/svg"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	width="634pt" height="101pt"
+	viewBox="867 660 10056 1602">
+<g fill="none">
+<!-- Line -->
+<rect x="3150" y="1800" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="3600" y="1800" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4500" y="1800" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="5400" y="1800" width="1800" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="7200" y="1800" width="1800" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2700" y="1800" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="900" y="900" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2250" y="900" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="3150" y="900" width="1800" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4950" y="900" width="2250" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="7200" y="900" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="8550" y="900" width="2340" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<polyline points=" 900,1350 2700,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 2250,1350 3150,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 3150,1350 3600,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 4950,1350 4500,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 7200,1350 5400,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 8550,1350 7200,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 9000,1800 10890,1350"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Text -->
+<text xml:space="preserve" x="2790" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">0x20</text>
+<!-- Text -->
+<text xml:space="preserve" x="3240" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">0x0</text>
+<!-- Text -->
+<text xml:space="preserve" x="7290" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">BE uint32</text>
+<!-- Text -->
+<text xml:space="preserve" x="5490" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">BE uint32</text>
+<!-- Text -->
+<text xml:space="preserve" x="4590" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">BE int16</text>
+<!-- Text -->
+<text xml:space="preserve" x="3690" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">BE uint16</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Frame Type</text>
+<!-- Text -->
+<text xml:space="preserve" x="2340" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Version</text>
+<!-- Text -->
+<text xml:space="preserve" x="5040" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Beacon Temperature</text>
+<!-- Text -->
+<text xml:space="preserve" x="7290" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">PDU count</text>
+<!-- Text -->
+<text xml:space="preserve" x="8640" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Time since power on</text>
+<!-- Text -->
+<text xml:space="preserve" x="2340" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">1 octet</text>
+<!-- Text -->
+<text xml:space="preserve" x="3240" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">2 octets</text>
+<!-- Text -->
+<text xml:space="preserve" x="5040" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">2 octets</text>
+<!-- Text -->
+<text xml:space="preserve" x="7290" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">4 octets</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">1 octet</text>
+<!-- Text -->
+<text xml:space="preserve" x="8640" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">4 octets</text>
+<!-- Text -->
+<text xml:space="preserve" x="3240" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Battery Voltage (mV)</text>
+</g>
+</svg>

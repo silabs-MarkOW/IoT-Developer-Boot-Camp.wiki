@@ -1,0 +1,71 @@
+<?xml version="1.0" standalone="no"?>
+<!-- Creator: fig2dev Version 3.2.7a -->
+<!-- CreationDate: 2022-01-08 14:15:00 -->
+<!-- Magnification: 1.05 -->
+<svg	xmlns="http://www.w3.org/2000/svg"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	width="343pt" height="200pt"
+	viewBox="867 2238 5445 3174">
+<g fill="none">
+<!-- Line -->
+<rect x="900" y="2250" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2250" y="2250" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="3600" y="2250" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4950" y="2250" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2700" y="4950" width="2700" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1800" y="3600" width="3600" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="900" y="3600" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1800" y="4950" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<polyline points=" 900,2700 900,3600"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 2250,2700 5400,3600"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 1800,4050 1800,4950"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 5400,4050 5400,4950"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Text -->
+<text xml:space="preserve" x="4185" y="2475" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">...</text>
+<!-- Text -->
+<text xml:space="preserve" x="1890" y="5310" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AD Type</text>
+<!-- Text -->
+<text xml:space="preserve" x="2790" y="5310" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AD Data</text>
+<!-- Text -->
+<text xml:space="preserve" x="1890" y="3960" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Data</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="3960" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">Length</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="2610" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AD Structure 1</text>
+<!-- Text -->
+<text xml:space="preserve" x="2340" y="2610" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AD Structure 2</text>
+<!-- Text -->
+<text xml:space="preserve" x="5040" y="2610" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AD Structure N</text>
+<!-- Text -->
+<text xml:space="preserve" x="1890" y="4860" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">1 octet</text>
+<!-- Text -->
+<text xml:space="preserve" x="2790" y="4860" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">Length -1 octets</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="3510" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">1 octet</text>
+<!-- Text -->
+<text xml:space="preserve" x="1890" y="3510" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">Length octets</text>
+</g>
+</svg>

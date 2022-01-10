@@ -1,0 +1,89 @@
+<?xml version="1.0" standalone="no"?>
+<!-- Creator: fig2dev Version 3.2.7a -->
+<!-- CreationDate: 2022-01-08 18:26:54 -->
+<!-- Magnification: 1.05 -->
+<svg	xmlns="http://www.w3.org/2000/svg"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	width="316pt" height="170pt"
+	viewBox="1317 210 5016 2685">
+<g fill="none">
+<!-- Line -->
+<rect x="1800" y="450" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2250" y="450" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="3600" y="450" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4050" y="450" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1350" y="1350" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1800" y="1350" width="900" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="3150" y="1350" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="3600" y="1350" width="2250" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1350" y="2250" width="3600" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<polyline points=" 1350,1800 1350,2250"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 2700,1800 2430,2250"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 3150,1800 2430,2250"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 5850,1800 4950,2250"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 1800,900 1800,1350"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 3150,900 2700,1350"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 3600,900 3600,1350"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 5850,1350 6300,900"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<rect x="4950" y="450" width="1350" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Text -->
+<text xml:space="preserve" x="1890" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03</text>
+<!-- Text -->
+<text xml:space="preserve" x="2340" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AA FE</text>
+<!-- Text -->
+<text xml:space="preserve" x="3690" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">16</text>
+<!-- Text -->
+<text xml:space="preserve" x="4140" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">AA FE</text>
+<!-- Text -->
+<text xml:space="preserve" x="5040" y="810" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">TLM Frame</text>
+<!-- Text -->
+<text xml:space="preserve" x="5040" y="360" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">14 octets</text>
+<!-- Text -->
+<text xml:space="preserve" x="1440" y="1710" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03</text>
+<!-- Text -->
+<text xml:space="preserve" x="1890" y="1710" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03 AA FE</text>
+<!-- Text -->
+<text xml:space="preserve" x="3240" y="1710" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">11</text>
+<!-- Text -->
+<text xml:space="preserve" x="3690" y="1710" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">16 AA FE + TLM Frame</text>
+<!-- Text -->
+<text xml:space="preserve" x="1440" y="2610" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03 03 AA FE 11 16 AA  FE+ 14 octets of TLM</text>
+<!-- Text -->
+<text xml:space="preserve" x="1350" y="2880" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="normal" font-size="144" text-anchor="start">22 octets</text>
+</g>
+</svg>

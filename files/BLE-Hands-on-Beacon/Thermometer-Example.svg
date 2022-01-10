@@ -1,0 +1,112 @@
+<?xml version="1.0" standalone="no"?>
+<!-- Creator: fig2dev Version 3.2.7a -->
+<!-- CreationDate: 2022-01-08 16:01:03 -->
+<!-- Magnification: 1.05 -->
+<svg	xmlns="http://www.w3.org/2000/svg"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	width="526pt" height="144pt"
+	viewBox="867 888 8346 2274">
+<g fill="none">
+<!-- Line -->
+<rect x="900" y="900" width="6480" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="900" y="1800" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1350" y="1800" width="630" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2250" y="1800" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2700" y="1800" width="810" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4050" y="1800" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4500" y="1800" width="4680" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="900" y="2700" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="1350" y="2700" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2250" y="2700" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="2700" y="2700" width="630" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<rect x="4050" y="2700" width="450" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Line -->
+<polyline points=" 900,1350 900,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 1620,1350 1980,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 1620,1350 2250,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 2520,1350 3510,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 2520,1350 4050,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 7380,1350 9180,1800"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 1350,2250 900,2700"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 1980,2250 1800,2700"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 2700,2250 2250,2700"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 3510,2250 3330,2700"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 4500,2250 4050,2700"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<polyline points=" 9180,2250 6750,2700"
+	stroke="#000000" stroke-width="30px" stroke-dasharray="80 80"/>
+<!-- Line -->
+<rect x="4500" y="2700" width="2250" height="450"
+	stroke="#000000" stroke-width="8px"/>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">02</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="1260" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">02 01 06 03 03 09 18 14 09 54 68 65 72 6d 6f 6d 65 74 65 72 20 45 78 61 6d 70 6c 65</text>
+<!-- Text -->
+<text xml:space="preserve" x="1440" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">01 06</text>
+<!-- Text -->
+<text xml:space="preserve" x="2340" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03</text>
+<!-- Text -->
+<text xml:space="preserve" x="2790" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03 09 18</text>
+<!-- Text -->
+<text xml:space="preserve" x="4140" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">14</text>
+<!-- Text -->
+<text xml:space="preserve" x="4590" y="2160" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">09 54 68 65 72 6d 6f 6d 65 74 65 72 20 45 78 61 6d 70 6c 65</text>
+<!-- Text -->
+<text xml:space="preserve" x="990" y="3060" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">01</text>
+<!-- Text -->
+<text xml:space="preserve" x="1440" y="3060" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">06</text>
+<!-- Text -->
+<text xml:space="preserve" x="2340" y="3060" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">03</text>
+<!-- Text -->
+<text xml:space="preserve" x="2790" y="3060" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">09 18</text>
+<!-- Text -->
+<text xml:space="preserve" x="4140" y="3060" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">09</text>
+<!-- Text -->
+<text xml:space="preserve" x="4590" y="3060" fill="#000000" font-family="Helvetica Narrow" font-style="normal" font-weight="bold" font-size="144" text-anchor="start">"Thermometer Example"</text>
+</g>
+</svg>
