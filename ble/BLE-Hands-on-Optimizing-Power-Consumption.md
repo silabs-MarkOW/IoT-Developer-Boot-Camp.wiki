@@ -47,7 +47,7 @@ You may be surprised by how much the current increases if the connectable type i
                                          sl_bt_advertiser_connectable_scannable);
       app_assert_status(sc);
 
-Switch to the **secure_thermometer** project.  Compare the average current when advertising to the average current when connected.
+Switch to the **secure_thermometer** project.  Compare the average current when advertising to the average current when connected.  We have control of the timing of advertisement, but since the *central* device controls the connection parameters, it would appear nothing can be done to improve current during connection.  However, it is possible to *request* different connection parameters using [`sl_bt_connection_set_parameters`](https://docs.silabs.com/bluetooth/3.3/a00054#ga322a5f4020bef878c5fb309371d1f867).  The central is not required to honor this request.
 
 # Conclusion
 
