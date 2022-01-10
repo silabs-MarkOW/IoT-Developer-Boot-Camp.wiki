@@ -47,6 +47,8 @@ You may be surprised by how much the current increases if the connectable type i
                                          sl_bt_advertiser_connectable_scannable);
       app_assert_status(sc);
 
+Switch to the **secure_thermometer** project.  Compare the average current when advertising to the average current when connected.
+
 # Conclusion
 
 With simple the simple Bluetooth alone examples it is difficult to optimize much other than maximizing time spent asleep.  In a noisy environment it may be cheaper to use smaller packets so that in the event that a packet is corrupted, the volume of resent data is minimized.  However most real projects will include several other peripheral and Energy Monitor can be a valuable tool in testing.
