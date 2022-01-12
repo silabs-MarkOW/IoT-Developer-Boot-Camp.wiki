@@ -121,6 +121,8 @@ As a starting point we can define a function to populate the TLM fields and set 
 	  app_assert_status(sc);
 	}
 
+Note the use of the functions `__builtin_bswap16` and `__builtin_bswap32`.  These are provided by the compiler, GCC, to perform byte swapping compatible with converting between big-endian and little-endian.  These functions expand to one (32-bit) or two (16-bit) assembly instructions on the ARM Cotrex M4 (Series 1) and M33 (Series 2).
+
 Since the Beacon will not be connectable, we can simplify `sl_bt_on_event`.  It only requires a handler for the [system-boot](https://docs.silabs.com/bluetooth/3.3/a00032) event, where we allocate an advertising handle using [`sl_bt_advertiser_create_set`](https://docs.silabs.com/bluetooth/3.3/a00039#gaa2006031a5d5b1bfdf9417b4c82b36f7), set the advertising interval with [`sl_bt_advertiser_set_timing`](https://docs.silabs.com/bluetooth/3.3/a00039#ga2124b32ebba98612731be0e2b7b9cf1f), set the advertising data using the above defined `setAdvData`, then start advertising with [`sl_bt_legacy_advertiser_start`](https://docs.silabs.com/bluetooth/3.3/a00043#gafbe2b47ed2e88b2c96ef028e1df388d3).
 
 	void sl_bt_on_event(sl_bt_msg_t *evt)
