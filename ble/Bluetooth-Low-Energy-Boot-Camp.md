@@ -10,7 +10,7 @@
 ## One Day Workshop
 | Time | Content |  
 |:---- |:----|    
-| as needed | [Slide Deck of Presentation](https://www.dropbox.com/scl/fi/npn921heq4x0j30yid0cf/Bluetooth-Bootcamp_final.pptx?dl=0&rlkey=9s9d3yrtt001h75ao3jik4anv) (link to dropbox)|
+| as needed | [Slide Deck of Presentation](https://www.dropbox.com/scl/fi/1gwmgj5x61po3eodaeior/Bluetooth_Bootcamp.pptx?dl=0&rlkey=k638jgm70a6ydaeb6rimnnpy7) (link to dropbox)|
 | 45 min | [Hands on : Getting Started](BLE-Hands-on-Getting-Started) |
 | 40 min | [Hands on : Beacon](BLE-Hands-on-Beacon) |
 | 40 min | [Hands on : Simple Server and Using Network Analyzer](BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer) |
