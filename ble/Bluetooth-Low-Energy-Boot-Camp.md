@@ -11,10 +11,15 @@
 | Time | Content |  
 |:---- |:----|    
 | as needed | [Slide Deck of Presentation](https://www.dropbox.com/scl/fi/1gwmgj5x61po3eodaeior/Bluetooth_Bootcamp.pptx?dl=0&rlkey=k638jgm70a6ydaeb6rimnnpy7) (link to dropbox)|
+| 17 min | Introduction presentation |
 | 45 min | [Hands on : Getting Started](BLE-Hands-on-Getting-Started) |
+| 16 min | Advertising and Scanning presentation |
 | 40 min | [Hands on : Beacon](BLE-Hands-on-Beacon) |
+| 11 min | Connection presentation |
 | 40 min | [Hands on : Simple Server and Using Network Analyzer](BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer) |
+| 10 min  | GATT presentation |
 | 40 min | [Hands on : Working with Characteristics](BLE-Hands-on-Working-with-Characteristics) |
+| 10 min | Security |
 | 30 min | [Hands on : Bonding and Protected Characteristics](BLE-Hands-on-Bonding-and-Protected-Characteristics) |
 | 20 min | [Hands on : Optimizing Power Consumption](BLE-Hands-on-Optimizing-Power-Consumption) |
 *************
