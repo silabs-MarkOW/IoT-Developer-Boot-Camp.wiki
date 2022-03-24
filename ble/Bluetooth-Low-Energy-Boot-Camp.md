@@ -24,7 +24,7 @@
 | 20 min | [Hands on : Optimizing Power Consumption](BLE-Hands-on-Optimizing-Power-Consumption) |
 *************
 
-## Reference
-- [Zigbee Onboarding Roadmap][Zigbee Onboarding Roadmap]
+## Prework and Hardware requirements
 
-[Zigbee Onboarding Roadmap]: files/ZB-Zigbee-Boot-Camp/Silicon-Labs-ZigBee-Onboarding-Roadmap.pdf
+* PC with current install of [Simplicity Studio 5](https://www.silabs.com/developers/simplicity-studio), with GSDK 4.0.2
+* EFR32 Development kit with a Bluetooth capable radio board.
