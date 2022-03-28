@@ -10,7 +10,6 @@
 ## One Day Workshop
 | Time | Content |  
 |:---- |:----|    
-| as needed | [Slide Deck of Presentation](https://www.dropbox.com/scl/fi/1gwmgj5x61po3eodaeior/Bluetooth_Bootcamp.pptx?dl=0&rlkey=k638jgm70a6ydaeb6rimnnpy7) (link to dropbox)|
 | 17 min | Introduction presentation |
 | 45 min | [Hands on : Getting Started](BLE-Hands-on-Getting-Started) |
 | 16 min | Advertising and Scanning presentation |
@@ -30,3 +29,6 @@
 * PC with current install of [Simplicity Studio 5](https://www.silabs.com/developers/simplicity-studio), with GSDK 4.0.2
 * Mobile device with [EFR Connect](https://www.silabs.com/developers/efr-connect-mobile-app) app installed.
 * EFR32 Development kit with a Bluetooth capable radio board.
+
+## Resources ##
+* [Slide Deck of Presentation](https://www.dropbox.com/scl/fi/1gwmgj5x61po3eodaeior/Bluetooth_Bootcamp.pptx?dl=0&rlkey=k638jgm70a6ydaeb6rimnnpy7) (link to dropbox)
