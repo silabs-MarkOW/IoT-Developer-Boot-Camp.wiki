@@ -27,4 +27,5 @@
 ## Prework and Hardware requirements
 
 * PC with current install of [Simplicity Studio 5](https://www.silabs.com/developers/simplicity-studio), with GSDK 4.0.2
+* Mobile device with [EFR Connect](https://www.silabs.com/developers/efr-connect-mobile-app) app installed.
 * EFR32 Development kit with a Bluetooth capable radio board.
