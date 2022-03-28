@@ -17,6 +17,7 @@
 | 40 min | [Hands on : Beacon](BLE-Hands-on-Beacon) |
 | 11 min | Connection presentation |
 | 40 min | [Hands on : Simple Server and Using Network Analyzer](BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer) |
+| 45 hour | *BREAK* |
 | 10 min  | GATT presentation |
 | 40 min | [Hands on : Working with Characteristics](BLE-Hands-on-Working-with-Characteristics) |
 | 10 min | Security presentation |
