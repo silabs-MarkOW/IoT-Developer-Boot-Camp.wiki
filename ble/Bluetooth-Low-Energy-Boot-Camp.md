@@ -7,7 +7,7 @@
 
 
 
-## One Day Workshop
+## One Day Workshop (Broken over 2 days 3/29 & 3/31)
 | Time | Content |  
 |:---- |:----|    
 | 17 min | Introduction presentation |
