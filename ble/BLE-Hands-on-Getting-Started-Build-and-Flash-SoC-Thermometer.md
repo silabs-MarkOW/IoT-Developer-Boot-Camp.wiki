@@ -36,4 +36,4 @@ Program the device.
 </div>  
 </br>  
 
-The device is now fully programmed.  Verfy with EFR Connect exercise.  In the following exercise we will examine the code.
+The device is now fully programmed.  Verify with EFR Connect exercise.  In the following exercise we will examine the code.
