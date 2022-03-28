@@ -30,4 +30,4 @@ Selecting the Device Info icon (9), will display further infomation read from th
   <img src="files/BLE-Hands-on-Getting-Started-Using-Commander/commander-4.png">
 </div>
 
-Be sure to close Simplicity Commander when you are done, it it maintains a connection to the devices debug port.  This restricts the devices ability to turn off clocks, so will interfere with energy measurements.
+Be sure to close Simplicity Commander when you are done, it it maintains a connection to the device's debug port.  This restricts the devices ability to turn off clocks, so will interfere with energy measurements.
