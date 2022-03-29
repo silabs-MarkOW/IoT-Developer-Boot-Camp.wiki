@@ -1,6 +1,6 @@
 In this work sheet we will revisit **Bluetooth - SoC Thermometer** and introduce the Network Analyzer tool.
 
-Reopen the **Bluetooth - SoC Thermometer** project.  Select the .slcp file and switch to the **SOFTWARE COMPONENTS** tab.  Enter "pti" into the search box.  Scroll down to the **RAIL Utility, PTI** component (1) under Platform / Radio.  Verify that it is selected.  This component provides the interface used by the Network Analyzer.  Since we we are working with WSTK mounted radio boards, the configuration is already entered.  If you had to add the component be sure to rebuild the application before flashing.  Flash the appication to the device.
+Reopen the **Bluetooth - SoC Thermometer** project.  Select the .slcp file and switch to the **SOFTWARE COMPONENTS** tab.  Enter "pti" into the search box.  Scroll down to the **RAIL Utility, PTI** component (1) under Platform / Radio.  Verify that it is selected.  This component provides the interface used by the Network Analyzer.  Since we we are working with WSTK mounted radio boards, the configuration is already entered.  If you had to add the component be sure to rebuild the application before flashing.  Flash the application to the device.
 
 ![AdvData](files/BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer/pti.png)
 
