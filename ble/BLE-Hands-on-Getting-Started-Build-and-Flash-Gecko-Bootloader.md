@@ -22,7 +22,8 @@ A dialog will display the progess as the project is created.
 </br>  
 
 Finally the Simplicity IDE perspective is opened with the newly created Gecko Bootloader project.  While the GBL has many configuration options, the defaults will be fine.  
-if we need to build a First Stage Bootloader, it is necessary to add a Post-build step as detailed in Section 6, point 4 of [UG489](https://www.silabs.com/documents/public/user-guides/ug489-gecko-bootloader-user-guide-gsdk-4.pdf)
+If we need to build a First Stage Bootloader, it is necessary to add a Post-build step as detailed in Section 6, point 4 of [UG489](https://www.silabs.com/documents/public/user-guides/ug489-gecko-bootloader-user-guide-gsdk-4.pdf)
+
 Select the project root in the Project Explorer panel (2).  Click the Build icon (3).
 
 <div align="center">
