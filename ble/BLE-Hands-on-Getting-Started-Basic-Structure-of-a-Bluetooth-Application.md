@@ -43,7 +43,7 @@ Other than logging, the connection-opened handler does not do anything.  It is n
 The connection-closed event restarts advertising.
 
 ## Watching VCOM
-Bluetooth - SoC Thermometer sends logs to the USART connected to VCOM.  We can observe the logs by connecting a terminal emulator to the omp port / device reported in the Using Commander exercise.  In this case I am using Tera Term.  After resetting the device using the button, I see
+Bluetooth - SoC Thermometer sends logs to the USART connected to VCOM.  We can observe the logs by connecting a terminal emulator to the com port / device reported in the Using Commander exercise.  In this case I am using Tera Term.  After resetting the device using the button, I see
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Basic-Structure-of-a-Bluetooth-Application/tera-term.png"> 
