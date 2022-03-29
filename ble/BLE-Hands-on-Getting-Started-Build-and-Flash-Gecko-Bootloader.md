@@ -35,7 +35,7 @@ A progress dialog will appear (4).  The build process can be seen in the console
 </div>  
 </br>  
 
-Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices.  ERROR --- GBL does not appear to generate -combined image for any Series 1 devices.
+Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices, for Series 1 devices, if we need to build a First Stage Bootloader, it is necessary to add a Post-build step as detailed in Section 6, point 4 of [UG489](https://www.silabs.com/documents/public/user-guides/ug489-gecko-bootloader-user-guide-gsdk-4.pdf)
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-3.png"> 
