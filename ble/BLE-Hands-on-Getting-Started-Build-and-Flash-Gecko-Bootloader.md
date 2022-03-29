@@ -21,7 +21,9 @@ A dialog will display the progess as the project is created.
 </div>  
 </br>  
 
-Finally the Simplicity IDE perspective is opened with the newly created Gecko Bootloader project.  While the GBL has many configuration options, the defaults will be fine.  Select the project root in the Project Explorer panel (2).  Click the Build icon (3).
+Finally the Simplicity IDE perspective is opened with the newly created Gecko Bootloader project.  While the GBL has many configuration options, the defaults will be fine.  
+if we need to build a First Stage Bootloader, it is necessary to add a Post-build step as detailed in Section 6, point 4 of [UG489](https://www.silabs.com/documents/public/user-guides/ug489-gecko-bootloader-user-guide-gsdk-4.pdf)
+Select the project root in the Project Explorer panel (2).  Click the Build icon (3).
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-1.png"> 
@@ -35,7 +37,7 @@ A progress dialog will appear (4).  The build process can be seen in the console
 </div>  
 </br>  
 
-Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices, for Series 1 devices, if we need to build a First Stage Bootloader, it is necessary to add a Post-build step as detailed in Section 6, point 4 of [UG489](https://www.silabs.com/documents/public/user-guides/ug489-gecko-bootloader-user-guide-gsdk-4.pdf)
+Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices, for Series 1 devices, if we added the Post-build step, there would also be a bootloader-storage-internal-...-combined.s37 file which contains both first and second stage bootloaders.
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-3.png"> 
