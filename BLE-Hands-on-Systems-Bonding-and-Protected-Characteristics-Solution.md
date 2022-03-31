@@ -1,7 +1,8 @@
 The following is my entire "app.c" which can be dropped into **Bluetooth - SoC Empty**.  It requires the Software following software components:
 * Bluetooth / Feature / **Legacy Advertiser**
 * Platform / Driver / **TEMPDRV**
-
+* Platform / Driver / LED / **Simple LED** --- two instances: "led0" and "led1"
+* Platform / Driver / Button / **Simple Button** --- single instance: "btn0"led
 
 ***
 
