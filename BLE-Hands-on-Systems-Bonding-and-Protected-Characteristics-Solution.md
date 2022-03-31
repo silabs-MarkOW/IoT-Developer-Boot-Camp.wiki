@@ -3,6 +3,10 @@ The following is my entire "app.c" which can be dropped into **Bluetooth - SoC E
 * Platform / Driver / **TEMPDRV**
 
 
+***
+
+
+
 	/***************************************************************************//**
 	 * @file
 	 * @brief Core application logic.
