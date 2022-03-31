@@ -1,6 +1,5 @@
 The following is my entire "app.c" which can be dropped into **Bluetooth - SoC Empty**.  It requires the Software following software components:
-* Bluetooth / Feature / **Legacy Advertiser**
-* Platform / Driver / **TEMPDRV**
+* Application / Sensor / Relative Humidity and Temperature sensor
 * Platform / Driver / LED / **Simple LED** --- two instances: "led0" and "led1"
 
 ***
