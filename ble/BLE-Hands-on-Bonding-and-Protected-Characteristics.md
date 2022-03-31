@@ -50,3 +50,5 @@ The checking the state in the system-boot handler and calling [`sl_bt_sm_delete_
 * Add bonding requirement to secure_thermometer firmware.
 * Verify that bonding works as expected.
 * Try capturing PTI traffic during bonding and when bonded.
+
+My [solution](BLE-Hands-on-Systems-Bonding-and-Protected-Characteristics-Solution)
